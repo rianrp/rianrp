@@ -68,31 +68,39 @@ Meu trabalho conecta **desenvolvimento, design e produto**: interfaces profissio
 
 Site profissional para empresa do setor de energia, **no ar e gerando vendas**. Minha principal referência em projeto real: presença institucional, confiança e conversão de novos clientes.
 
-## Outros projetos
+## Cases e projetos entregues
+
+Projetos reais que construí e entreguei — alguns seguem no ar, outros são apresentados aqui como case, com a tela do trabalho final.
 
 <table>
   <tr>
     <td width="50%">
-      <h3>Chefinho Game Store</h3>
-      <p>Loja online com catálogo de produtos, carrinho e páginas de produto e contato.</p>
-      <p><a href="https://chefinhogamestore.vercel.app"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/chefinhogamestore">Código</a></p>
+      <img src="./image.png" alt="Lorena Andrade Class Academy" />
+      <h3>Lorena Andrade — Class Academy</h3>
+      <p><strong>Case entregue.</strong> Landing page premium para mentoria de modelos iniciantes, com visual editorial, prova social em fotos e chamada direta para inscrição e WhatsApp.</p>
+      <p><img src="https://img.shields.io/badge/Landing_page-0969DA?style=flat-square" alt="Landing page" /> <img src="https://img.shields.io/badge/Projeto_entregue-238636?style=flat-square" alt="Projeto entregue" /></p>
     </td>
     <td width="50%">
+      <img src="./image1.png" alt="InspiraView" />
       <h3>InspiraView</h3>
-      <p>Landing page com interface moderna e apresentação visual do produto.</p>
+      <p><strong>Produto próprio.</strong> Moodboard infinito para criativos: canvas livre, arrastar e soltar imagens, notas de texto e modo sempre visível sobre outros programas.</p>
       <p><a href="https://inspiraview.netlify.app/"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/inspiraview-landpage">Código</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <h3>GlowUp Page</h3>
-      <p>Página de vendas para produto digital, com estrutura focada em conversão.</p>
-      <p><a href="https://github.com/rianrp/GlowUpPage">Ver projeto →</a></p>
+      <img src="./land.png" alt="Tilekit" />
+      <h3>Tilekit</h3>
+      <p><strong>Produto próprio.</strong> Editor de mapas em tiles integrado ao Phaser com uma linha de código: simples, rápido e previsível para quem cria jogos.</p>
+      <p><a href="https://github.com/rianrp/landpage-tilekit">Ver projeto →</a></p>
     </td>
     <td width="50%">
-      <h3>Meu portfólio</h3>
-      <p>Portfólio pessoal construído com React, TypeScript e Tailwind CSS.</p>
-      <p><a href="https://github.com/rianrp/portfolirian">Ver projeto →</a></p>
+      <h3>Chefinho Game Store</h3>
+      <p><strong>Case entregue.</strong> Loja online com catálogo de produtos, carrinho e páginas de produto e contato.</p>
+      <p><a href="https://chefinhogamestore.vercel.app"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/chefinhogamestore">Código</a></p>
+      <h3>WritterBook</h3>
+      <p><strong>Em desenvolvimento ativo.</strong> Plataforma própria para escrever livros, com capítulos, resumos e assistência de IA em um ambiente limpo e focado.</p>
+      <p><a href="https://github.com/rianrp/WritterBook">Ver projeto →</a></p>
     </td>
   </tr>
 </table>
