@@ -1,178 +1,131 @@
-<h1 align="center">Devince</h1>
-
 <p align="center">
-  <strong>Front-End Developer • SaaS Builder • UI/UX • Project Manager</strong>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:7C3AED,100:2563EB&height=220&section=header&text=Rian%20Rodrigues&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Sites%20e%20landing%20pages%20que%20vendem&descAlignY=58&descSize=20" alt="Rian Rodrigues — Sites e landing pages que vendem" />
 </p>
 
 <p align="center">
-  I build digital products with strong interfaces, clean architecture and business-focused execution.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=7C3AED&center=true&vCenter=true&width=720&lines=Crio+sites+profissionais+para+empresas;Landing+pages+focadas+em+convers%C3%A3o;Design+moderno%2C+r%C3%A1pido+e+responsivo;Transformo+visitantes+em+clientes" alt="Crio sites profissionais para empresas e landing pages focadas em conversão" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:SEU_EMAIL">
-    <img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://SEU_PORTFOLIO.com">
-    <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  <a href="https://github.com/SEU_USUARIO_GITHUB">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dispon%C3%ADvel_para_freelance-059669?style=for-the-badge" alt="Disponível para freelance" />
+  <a href="https://github.com/rianrp">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 ---
 
-## About me
+## Sobre mim
 
-I’m a Front-End Developer focused on building SaaS platforms, business dashboards, landing pages, client portals and digital products.
+Sou desenvolvedor front-end e crio **sites e landing pages profissionais** para empresas e profissionais que querem vender mais online.
 
-My work connects development, design and product strategy. I care about interfaces that look professional, systems that scale and products that can actually generate business value.
+Meu trabalho une **design, velocidade e estratégia**: uma página bonita não basta — ela precisa passar confiança, carregar rápido no celular e levar o visitante a chamar você.
 
-Currently building products with React, TypeScript, Supabase, Firebase, modern UI systems and AI-assisted features.
-
----
-
-## Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,tailwind,materialui,supabase,firebase,git,github,figma,vercel,netlify,nodejs" />
-</p>
-
----
-
-## What I build
+## O que eu faço
 
 <table>
   <tr>
-    <td>
-      <strong>SaaS Platforms</strong><br/>
-      Scalable products with authentication, dashboards, payments and business logic.
+    <td width="50%">
+      <h3>◆ Sites institucionais</h3>
+      <p>Site completo para sua empresa passar confiança, apresentar serviços e receber contatos todos os dias.</p>
     </td>
-    <td>
-      <strong>Business Systems</strong><br/>
-      Internal tools, portals, admin panels and operational interfaces.
+    <td width="50%">
+      <h3>◆ Landing pages</h3>
+      <p>Página focada em uma oferta só: captar leads, vender um produto ou encher sua agenda.</p>
     </td>
   </tr>
   <tr>
-    <td>
-      <strong>Landing Pages</strong><br/>
-      Professional pages focused on conversion, trust and visual identity.
+    <td width="50%">
+      <h3>◆ Páginas de vendas</h3>
+      <p>Estrutura, visual e chamada para ação pensados para converter visitante em comprador.</p>
     </td>
-    <td>
-      <strong>AI Features</strong><br/>
-      Smart assistants, content generation, automation and product acceleration.
+    <td width="50%">
+      <h3>◆ Redesign de sites</h3>
+      <p>Seu site atual com visual profissional, rápido, responsivo e pronto para vender.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## Featured Projects
+## Projeto em destaque
+
+<p align="center">
+  <img src="./helixq.png" alt="HelixQ Energia" />
+</p>
+
+<h3 align="center">HelixQ Energia</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/No_ar-059669?style=flat-square" alt="No ar" />
+  <img src="https://img.shields.io/badge/Gerando_vendas-7C3AED?style=flat-square" alt="Gerando vendas" />
+  <img src="https://img.shields.io/badge/Site_institucional-2563EB?style=flat-square" alt="Site institucional" />
+</p>
+
+Site profissional para empresa do setor de energia, **no ar e gerando vendas**. Minha principal referência em sites que unem presença institucional, confiança e conversão de novos clientes.
+
+## Outros projetos
 
 <table>
   <tr>
     <td width="50%">
-      <a href="https://LINK_DO_GENIOLAB.com">
-        <img src="https://raw.githubusercontent.com/SEU_USUARIO_GITHUB/SEU_REPOSITORIO/main/assets/geniolab.png" style="border-radius: 12px;" alt="GenioLab" />
-      </a>
-      <h3>GenioLab</h3>
-      <p>
-        Gamified educational platform for children, focused on Portuguese and Math learning with points, achievements, parent dashboard and AI-powered resources.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Supabase-181818?style=flat&logo=supabase&logoColor=3ECF8E" />
-        <img src="https://img.shields.io/badge/EdTech-7C3AED?style=flat" />
-      </p>
+      <h3>Chefinho Game Store</h3>
+      <p>Loja online com catálogo de produtos, carrinho e páginas de produto e contato.</p>
+      <p><a href="https://chefinhogamestore.vercel.app"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/chefinhogamestore">Código</a></p>
     </td>
     <td width="50%">
-      <a href="https://LINK_DO_WRITTERBOOK.com">
-        <img src="https://github.com/rianrp/rianrp/edit/main/image.png" style="border-radius: 12px;" alt="WritterBook" />
-      </a>
-      <h3>WritterBook</h3>
-      <p>
-        SaaS platform for writers focused on book creation, chapters, summaries and AI-assisted writing in a clean and focused environment.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Firebase-111827?style=flat&logo=firebase&logoColor=FFCA28" />
-        <img src="https://img.shields.io/badge/AI-111827?style=flat" />
-      </p>
-    </td>
-  </tr>
-
-  <tr>
-    <td width="50%">
-      <a href="https://LINK_DA_HELIXQ.com">
-        <img src="https://raw.githubusercontent.com/SEU_USUARIO_GITHUB/SEU_REPOSITORIO/main/assets/helixq.png" style="border-radius: 12px;" alt="HelixQ Energia" />
-      </a>
-      <h3>HelixQ Energia</h3>
-      <p>
-        Professional web project for an energy company, focused on institutional presence, conversion and future system expansion.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Astro-111827?style=flat&logo=astro&logoColor=FF5D01" />
-        <img src="https://img.shields.io/badge/Supabase-181818?style=flat&logo=supabase&logoColor=3ECF8E" />
-        <img src="https://img.shields.io/badge/Web-2563EB?style=flat" />
-      </p>
-    </td>
-    <td width="50%">
-      <a href="https://inspiraview.netlify.app/">
-        <img src="https://raw.githubusercontent.com/SEU_USUARIO_GITHUB/SEU_REPOSITORIO/main/assets/inspiraview.png" style="border-radius: 12px;" alt="InspiraView" />
-      </a>
       <h3>InspiraView</h3>
-      <p>
-        Visual project focused on inspiration, presentation, modern interface experience and creative digital composition.
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Frontend-111827?style=flat" />
-        <img src="https://img.shields.io/badge/Design-9333EA?style=flat" />
-        <img src="https://img.shields.io/badge/Netlify-111827?style=flat&logo=netlify&logoColor=00C7B7" />
-      </p>
+      <p>Landing page com interface moderna e apresentação visual do produto.</p>
+      <p><a href="https://inspiraview.netlify.app/"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/inspiraview-landpage">Código</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>GlowUp Page</h3>
+      <p>Página de vendas para produto digital, com estrutura focada em conversão.</p>
+      <p><a href="https://github.com/rianrp/GlowUpPage">Ver projeto →</a></p>
+    </td>
+    <td width="50%">
+      <h3>Meu portfólio</h3>
+      <p>Portfólio pessoal construído com React, TypeScript e Tailwind CSS.</p>
+      <p><a href="https://github.com/rianrp/portfolirian">Ver projeto →</a></p>
     </td>
   </tr>
 </table>
 
 ---
 
-## GitHub Stats
+## Como funciona trabalhar comigo
+
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>1</strong><br/><strong>Conversa rápida</strong><br/>Entendo seu negócio, seu objetivo e quem você quer alcançar.</td>
+    <td align="center" width="25%"><strong>2</strong><br/><strong>Proposta clara</strong><br/>Escopo, prazo e valor fechados antes de começar, sem surpresa.</td>
+    <td align="center" width="25%"><strong>3</strong><br/><strong>Design e código</strong><br/>Você acompanha o progresso e aprova cada etapa.</td>
+    <td align="center" width="25%"><strong>4</strong><br/><strong>Site no ar</strong><br/>Publicação e testes no celular e no computador.</td>
+  </tr>
+</table>
+
+## Tecnologias
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=react,ts,js,html,css,vite,tailwind,materialui,supabase,firebase,git,github,figma,vercel,netlify,nodejs&perline=8" alt="React, TypeScript, JavaScript, HTML, CSS, Vite, Tailwind, Material UI, Supabase, Firebase, Git, GitHub, Figma, Vercel, Netlify e Node.js" />
 </p>
 
----
+## GitHub em números
 
-<details>
-  <summary><strong>My journey</strong></summary>
-
-<br/>
-
-I started by building interfaces and improving visual details.
-
-Over time, I moved from simple pages to complete digital products, working with SaaS platforms, dashboards, authentication flows, databases, payments, client projects and product strategy.
-
-Today, my focus is building practical, scalable and visually strong products that solve real problems.
-
-</details>
-
----
-
-## Current focus
-
-<p>
-  <img src="https://img.shields.io/badge/SaaS_Products-111827?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UI%2FUX_Systems-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Features-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Business_Dashboards-059669?style=for-the-badge" />
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=rianrp&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub de Rian Rodrigues" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rianrp&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas por Rian Rodrigues" />
 </p>
 
 ---
 
 <p align="center">
-  <strong>Building products. Designing interfaces. Turning ideas into systems.</strong>
+  <strong>Precisa de um site ou landing page para o seu negócio?</strong><br/>
+  Me chama aqui no GitHub e me conta sua ideia. Respondo com os próximos passos e uma proposta sem compromisso.
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:7C3AED,100:0D1117&height=110&section=footer" alt="" />
 </p>
