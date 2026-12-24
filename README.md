@@ -15,6 +15,9 @@
   <a href="https://github.com/rianrp">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://www.linkedin.com/in/rianrodri/">
+    <img src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
 
 ---
@@ -24,6 +27,8 @@
 Sou desenvolvedor front-end com experiência na construção de **sites, landing pages, dashboards e produtos digitais** com React e TypeScript.
 
 Meu trabalho conecta **desenvolvimento, design e produto**: interfaces profissionais, código organizado, performance e foco na experiência de quem usa — e no resultado para o negócio.
+
+Entre 2022 e 2026, atuei como desenvolvedor front-end na plataforma de viagens corporativas da Linestur / Lines360, utilizada por **mais de 500 empresas**, incluindo um fluxo de leitura de comprovantes por OCR com cerca de **6.000 comprovantes processados por mês**. Desde 2024, também construo produtos SaaS para clientes, com resultados documentados abaixo.
 
 ## Competências
 
@@ -66,7 +71,7 @@ Meu trabalho conecta **desenvolvimento, design e produto**: interfaces profissio
   <img src="https://img.shields.io/badge/Site_institucional-57606A?style=flat-square" alt="Site institucional" />
 </p>
 
-Site profissional para empresa do setor de energia, **no ar e gerando vendas**. Minha principal referência em projeto real: presença institucional, confiança e conversão de novos clientes.
+Provador virtual com IA e portal administrativo para a operação HelixQ, **no ar e gerando vendas**: **R$ 250.562,02 em pagamentos confirmados acumulados** até 21/10/2026, antes das taxas dos meios de pagamento. Minha principal referência em projeto real.
 
 ## Cases e projetos entregues
 
@@ -104,6 +109,31 @@ Projetos reais que construí e entreguei — alguns seguem no ar, outros são ap
     </td>
   </tr>
 </table>
+
+---
+
+## Resultados documentados
+
+Produtos que construí para clientes, com resultados registrados nos painéis das próprias operações (referência: 21/10/2026).
+
+<table>
+  <tr>
+    <td width="33%">
+      <h3>HelixQ</h3>
+      <p><strong>R$ 250.562,02</strong><br/>em pagamentos confirmados acumulados, incluindo pagamentos manuais registrados na plataforma.</p>
+    </td>
+    <td width="33%">
+      <h3>Aivaro</h3>
+      <p><strong>R$ 180.077</strong><br/>em 768 transações aprovadas na plataforma de vídeos e anúncios com IA, entregue em cerca de um mês.</p>
+    </td>
+    <td width="33%">
+      <h3>Dropboox</h3>
+      <p><strong>R$ 16.643</strong><br/>brutos em 59 compras aprovadas entre 08 e 21/10/2026, no mês de lançamento do marketplace de conteúdo digital.</p>
+    </td>
+  </tr>
+</table>
+
+<sub>Valores das operações, em bases diferentes por projeto (bruto, acumulado ou com pagamentos manuais), antes de taxas e impostos. Não representam lucro nem receita pessoal. Detalhes e trajetória completa no meu <a href="https://www.linkedin.com/in/rianrodri/">LinkedIn</a>.</sub>
 
 ---
 
