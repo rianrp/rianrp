@@ -18,10 +18,6 @@ Entre 2022 e 2026, atuei como front-end na plataforma de viagens corporativas da
 
 ## Projeto em destaque — HelixQ
 
-<p align="center">
-  <img src="./helixq.png" alt="HelixQ" />
-</p>
-
 Provador virtual com IA e portal administrativo, **no ar e gerando vendas**: **R$ 250.562,02 em pagamentos confirmados acumulados** até 21/10/2026, antes das taxas dos meios de pagamento. Minha principal referência em projeto real.
 
 ## Resultados documentados
@@ -39,12 +35,10 @@ Produtos que construí para clientes, com resultados registrados nos painéis da
 <table>
   <tr>
     <td width="50%">
-      <img src="./image.png" alt="Lorena Andrade Class Academy" />
       <h3>Lorena Andrade — Class Academy</h3>
       <p><strong>Case entregue.</strong> Landing page premium para mentoria de modelos iniciantes, com visual editorial, prova social em fotos e chamada direta para inscrição e WhatsApp.</p>
     </td>
     <td width="50%">
-      <img src="./image1.png" alt="InspiraView" />
       <h3>InspiraView</h3>
       <p><strong>Produto próprio.</strong> Moodboard infinito para criativos: canvas livre, arrastar e soltar imagens, notas de texto e modo sempre visível.</p>
       <p><a href="https://inspiraview.netlify.app/"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/inspiraview-landpage">Código</a></p>
@@ -52,7 +46,6 @@ Produtos que construí para clientes, com resultados registrados nos painéis da
   </tr>
   <tr>
     <td width="50%">
-      <img src="./land.png" alt="Tilekit" />
       <h3>Tilekit</h3>
       <p><strong>Produto próprio.</strong> Editor de mapas em tiles integrado ao Phaser com uma linha de código.</p>
       <p><a href="https://github.com/rianrp/landpage-tilekit">Ver projeto →</a></p>
