@@ -30,37 +30,5 @@ Produtos que construí para clientes, com resultados registrados nos painéis da
 
 <sub>Valores das operações, em bases diferentes por projeto, antes de taxas e impostos. Não representam lucro nem receita pessoal.</sub>
 
-## Cases e produtos
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Lorena Andrade — Class Academy</h3>
-      <p><strong>Case entregue.</strong> Landing page premium para mentoria de modelos iniciantes, com visual editorial, prova social em fotos e chamada direta para inscrição e WhatsApp.</p>
-    </td>
-    <td width="50%">
-      <h3>InspiraView</h3>
-      <p><strong>Produto próprio.</strong> Moodboard infinito para criativos: canvas livre, arrastar e soltar imagens, notas de texto e modo sempre visível.</p>
-      <p><a href="https://inspiraview.netlify.app/"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/inspiraview-landpage">Código</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>Tilekit</h3>
-      <p><strong>Produto próprio.</strong> Editor de mapas em tiles integrado ao Phaser com uma linha de código.</p>
-      <p><a href="https://github.com/rianrp/landpage-tilekit">Ver projeto →</a></p>
-    </td>
-    <td width="50%">
-      <h3>Chefinho Game Store</h3>
-      <p><strong>Case entregue.</strong> Loja online com catálogo, carrinho e páginas de produto e contato.</p>
-      <p><a href="https://chefinhogamestore.vercel.app"><strong>Ver site ao vivo →</strong></a> · <a href="https://github.com/rianrp/chefinhogamestore">Código</a></p>
-      <h3>WritterBook</h3>
-      <p><strong>Em desenvolvimento ativo.</strong> Plataforma própria para escrever livros, com capítulos, resumos e assistência de IA.</p>
-      <p><a href="https://github.com/rianrp/WritterBook">Ver projeto →</a></p>
-    </td>
-  </tr>
-</table>
-
----
 
 **Aberto a oportunidades como desenvolvedor front-end/full-stack.** Me chama aqui no GitHub ou no [LinkedIn](https://www.linkedin.com/in/rianrodri/).
