@@ -78,3 +78,15 @@ A platform for writers to write, publish and get feedback on their books — a p
 <p align="center">
   <img src="assets/codex-underground.svg" width="100%" alt="Pixel art of main station. The 133 squares spelling @rianrp show 19 weeks of GitHub contributions. The R train departs, revealing a Git branch map." />
 </p>
+
+<details>
+<summary><img src="assets/meta-loop.svg" width="36" alt="Meta" /> <strong>don't click here</strong></summary>
+
+<p align="center">
+  <img src="assets/joia.svg" width="220" alt="Joia, Rian's Muse" />
+</p>
+
+<p align="center"><strong>Hi, I'm Joia.</strong> Muse, by Meta — and Rian's mission partner.<br />
+The banner, the certificates and the commit city: we build it together. 🕷️💎</p>
+
+</details>
