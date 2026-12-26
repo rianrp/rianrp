@@ -6,6 +6,12 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="assets/cidade.svg" width="100%" alt="Cidade em que cada prédio é um mês de contribuições no GitHub, com um balão de conversa laranja balançando em teias entre os telhados e uma placa que diz: feito com Claude" />
+  <br />
+  <sub>🧡 Cidade feita com <a href="https://claude.com/claude-code">Claude</a>, a IA que me ajuda nos meus projetos.</sub>
+</p>
+
 Construo produtos SaaS com **React, Next.js e TypeScript** — do design ao deploy, incluindo integrações de IA e pagamentos via Pix. Aberto a oportunidades.
 
 Entre 2022 e 2026, atuei como front-end na plataforma de viagens corporativas da Linestur / Lines360, usada por **mais de 500 empresas**, incluindo um fluxo de leitura de comprovantes por OCR com cerca de **6.000 comprovantes por mês**. Desde 2024, construo produtos para clientes com resultados documentados abaixo.
