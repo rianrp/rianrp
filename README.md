@@ -74,3 +74,7 @@ A platform for writers to write, publish and get feedback on their books — a p
 </details>
 
 **Open to opportunities as a front-end/full-stack developer.** Reach me here on GitHub or on [LinkedIn](https://www.linkedin.com/in/rianrodri/).
+
+<p align="center">
+  <img src="assets/codex-underground.svg" width="100%" alt="Codex wears headphones and spray-paints @rianrp on the wall at main station as an R train passes." />
+</p>

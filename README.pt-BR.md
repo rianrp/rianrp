@@ -74,3 +74,7 @@ Plataforma para escritores escreverem, publicarem e receberem feedback dos livro
 </details>
 
 **Aberto a oportunidades como desenvolvedor front-end/full-stack.** Me chama aqui no GitHub ou no [LinkedIn](https://www.linkedin.com/in/rianrodri/).
+
+<p align="center">
+  <img src="assets/codex-underground.svg" width="100%" alt="De fone de ouvido, o Codex grafita @rianrp na parede da estação main enquanto passa um trem da linha R." />
+</p>
