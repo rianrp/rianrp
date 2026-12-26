@@ -1,0 +1,37 @@
+name: Atualizar contribuições do metrô
+on:
+  schedule:
+    - cron: '37 5,17 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/atualizar_metro.py'
+      - '.github/workflows/metro.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: metro-rianrp
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    if: github.repository == 'rianrp/rianrp' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Colorir o nome com as contribuições do GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/atualizar_metro.py
+      - name: Publicar apenas se as cores mudarem
+        run: |
+          git add -- assets/codex-underground.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Atualiza as cores de @rianrp no metrô"
+          git push origin HEAD:main
