@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=150&section=header&text=Rian%20Rodrigues&fontSize=44&fontColor=E6EDF3&animation=fadeIn&fontAlignY=42&desc=Senior%20Front-End%20%26%20Full-Stack%20Developer&descAlignY=66&descSize=18" />
-    <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F6F8FA,100:EAEEF2&height=150&section=header&text=Rian%20Rodrigues&fontSize=44&fontColor=1F2328&animation=fadeIn&fontAlignY=42&desc=Senior%20Front-End%20%26%20Full-Stack%20Developer&descAlignY=66&descSize=18" />
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=150&section=header&text=Rian%20Rodrigues&fontSize=44&fontColor=E6EDF3&animation=fadeIn&fontAlignY=42&desc=Senior%20Front-End%20%26%20Full-Stack%20Developer&descAlignY=66&descSize=18" alt="Rian Rodrigues — Senior Front-End & Full-Stack Developer" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg" />
+    <img src="assets/banner-dark.svg" alt="Rian Rodrigues — Senior Front-End & Full-Stack Developer. Aberto a oportunidades. React, Next.js e TypeScript. R$ 250 mil+ em pagamentos confirmados no HelixQ, 768 transações aprovadas no Aivaro. SaaS, IA e Pix em produção." />
   </picture>
 </p>
 

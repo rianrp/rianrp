@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Rian Rodrigues — Senior Front-End &amp; Full-Stack Developer</title>
+  <desc id="desc">Aberto a oportunidades. React, Next.js e TypeScript. Mais de 250 mil reais em pagamentos confirmados no HelixQ e 768 transações aprovadas no Aivaro. SaaS, IA e Pix em produção.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#30363D"/>
+    </pattern>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#dots)" opacity="0.55"/>
+  <rect x="1" y="1" width="1198" height="298" fill="none" stroke="#30363D" stroke-width="2"/>
+  <circle class="pulse" cx="64" cy="66" r="7" fill="#3FB950"/>
+  <text x="84" y="73" font-size="19" letter-spacing="3" fill="#3FB950" font-weight="700">ABERTO A OPORTUNIDADES</text>
+  <text x="60" y="148" font-size="64" font-weight="800" fill="#E6EDF3">Rian Rodrigues</text>
+  <text x="62" y="196" font-size="27" fill="#9198A1">Senior Front-End &amp; Full-Stack Developer</text>
+  <text x="62" y="242" font-size="22" fill="#58A6FF">React · Next.js · TypeScript</text>
+  <line x1="760" y1="44" x2="760" y2="256" stroke="#30363D" stroke-width="2"/>
+  <text x="800" y="92" font-size="44" font-weight="800" fill="#E6EDF3">R$ 250 mil+</text>
+  <text x="800" y="122" font-size="19" fill="#9198A1">em pagamentos confirmados · HelixQ</text>
+  <text x="800" y="182" font-size="44" font-weight="800" fill="#E6EDF3">768</text>
+  <text x="800" y="212" font-size="19" fill="#9198A1">transações aprovadas · Aivaro</text>
+  <text x="800" y="262" font-size="21" font-weight="700" fill="#3FB950">SaaS · IA · Pix em produção</text>
+</svg>
