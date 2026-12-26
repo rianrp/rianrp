@@ -31,6 +31,12 @@ Produtos que construí para clientes, com resultados registrados nos painéis da
 <sub>Valores das operações, em bases diferentes por projeto, antes de taxas e impostos. Não representam lucro nem receita pessoal.</sub>
 
 
+## Construindo agora — WriterBook
+
+Plataforma para escritores escreverem, publicarem e receberem feedback dos livros — comunidade de publicação e ferramentas profissionais para terminar um livro, pensada primeiro para quem escreve e para uso no celular.
+
+**[writerbook.com.br](https://www.writerbook.com.br)**
+
 ---
 
 ## Certificados e cursos
