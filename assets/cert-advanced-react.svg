@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Advanced React: Design System, Design Patterns e Performance — AI Nuggets, julho de 2025</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#161B22"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.6" fill="#30363D"/>
+    </pattern>
+    <style>text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }</style>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)" opacity="0.55"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#30363D" stroke-width="2"/>
+  <text x="400" y="120" text-anchor="middle" font-size="24" letter-spacing="6" fill="#58A6FF" font-weight="700">AI NUGGETS</text>
+  <text x="400" y="230" text-anchor="middle" font-size="52" font-weight="800" fill="#E6EDF3">Advanced React</text>
+  <text x="400" y="300" text-anchor="middle" font-size="34" fill="#9198A1">Design System, Design Patterns</text>
+  <text x="400" y="350" text-anchor="middle" font-size="34" fill="#9198A1">e Performance</text>
+  <line x1="300" y1="410" x2="500" y2="410" stroke="#30363D" stroke-width="2"/>
+  <text x="400" y="470" text-anchor="middle" font-size="30" font-weight="700" fill="#E6EDF3">Rian Rodrigues</text>
+  <text x="400" y="520" text-anchor="middle" font-size="24" fill="#9198A1">julho de 2025</text>
+</svg>

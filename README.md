@@ -31,4 +31,80 @@ Produtos que construí para clientes, com resultados registrados nos painéis da
 <sub>Valores das operações, em bases diferentes por projeto, antes de taxas e impostos. Não representam lucro nem receita pessoal.</sub>
 
 
+---
+
+## Certificados e cursos
+
+13 certificados registrados no meu [LinkedIn](https://www.linkedin.com/in/rianrodri/), com link para a credencial de cada um quando disponível.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/records/1HOQZH7O1O5E"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~1HOQZH7O1O5E/CERTIFICATE_LANDING_PAGE~1HOQZH7O1O5E.jpeg" alt="Certificado Version Control — Meta" width="100%" /></a>
+<br /><strong>Version Control</strong><br />Meta · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/records/1HOQZH7O1O5E">Ver credencial</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.udemy.com/certificate/UC-3266186e-988a-4b52-b379-ba1b781e4417/"><img src="https://img-c.udemycdn.com/course/750x422/3604434_7884_3.jpg" alt="Capa do curso Microfrontends with React — Udemy" width="100%" /></a>
+<br /><strong>Microfrontends with React: A Complete Developer's Guide</strong><br />Udemy · jan. de 2026 · <a href="https://www.udemy.com/certificate/UC-3266186e-988a-4b52-b379-ba1b781e4417/">Ver credencial</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/records/2IWJ5A0ID4LT"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~2IWJ5A0ID4LT/CERTIFICATE_LANDING_PAGE~2IWJ5A0ID4LT.jpeg" alt="Certificado Incident Response and Digital Forensics — IBM" width="100%" /></a>
+<br /><strong>Incident Response and Digital Forensics</strong><br />IBM · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/records/2IWJ5A0ID4LT">Ver credencial</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/specialization/certificate/XNNQCV4M9O2I"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~XNNQCV4M9O2I/CERTIFICATE_LANDING_PAGE~XNNQCV4M9O2I.jpeg" alt="Certificado OWASP Top 10 - 2021 — InfoSEC" width="100%" /></a>
+<br /><strong>OWASP Top 10 - 2021</strong> (especialização)<br />InfoSEC · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/XNNQCV4M9O2I">Ver credencial</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/records/JGNE8W8YLCGH"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~JGNE8W8YLCGH/CERTIFICATE_LANDING_PAGE~JGNE8W8YLCGH.jpeg" alt="Certificado OWASP Top 10 - Risks 6-10 — InfoSEC" width="100%" /></a>
+<br /><strong>OWASP Top 10 - Risks 6-10</strong><br />InfoSEC · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/records/JGNE8W8YLCGH">Ver credencial</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/records/F3MCQR8X57RG"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~F3MCQR8X57RG/CERTIFICATE_LANDING_PAGE~F3MCQR8X57RG.jpeg" alt="Certificado OWASP Top 10 - Welcome and Risks 1-5 — InfoSEC" width="100%" /></a>
+<br /><strong>OWASP Top 10 - Welcome and Risks 1-5</strong><br />InfoSEC · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/records/F3MCQR8X57RG">Ver credencial</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/verify/M8JXW5A5GW1M"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~M8JXW5A5GW1M/CERTIFICATE_LANDING_PAGE~M8JXW5A5GW1M.jpeg" alt="Certificado Cybersecurity Case Studies and Capstone Project — IBM" width="100%" /></a>
+<br /><strong>Cybersecurity Case Studies and Capstone Project</strong><br />IBM · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/verify/M8JXW5A5GW1M">Ver credencial</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/account/accomplishments/records/8E0HL1OZH8LD"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~8E0HL1OZH8LD/CERTIFICATE_LANDING_PAGE~8E0HL1OZH8LD.jpeg" alt="Certificado Programming with JavaScript — Meta" width="100%" /></a>
+<br /><strong>Programming with JavaScript</strong><br />Meta · jan. de 2026 · <a href="https://www.coursera.org/account/accomplishments/records/8E0HL1OZH8LD">Ver credencial</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.coursera.org/share/4783793328042e4d9acf9f2ec17a3890"><img src="https://s3.amazonaws.com/coursera_assets/meta_images/generated/CERTIFICATE_LANDING_PAGE/CERTIFICATE_LANDING_PAGE~2KP8CZDQV6ZJ/CERTIFICATE_LANDING_PAGE~2KP8CZDQV6ZJ.jpeg" alt="Certificado Introduction to Front-End Development — Meta" width="100%" /></a>
+<br /><strong>Introduction to Front-End Development</strong><br />Meta · jan. de 2026 · <a href="https://www.coursera.org/share/4783793328042e4d9acf9f2ec17a3890">Ver credencial</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://vercel.com/academy/ai-sdk/certificate/kgTk2zVm8VZdyZPAg0HYnSav?certId=1521"><img src="https://vercel.com/academy/api/certificate?course=ai-sdk&amp;user=kgTk2zVm8VZdyZPAg0HYnSav&amp;mode=dark&amp;width=1840&amp;v=Rian+Santiago+Rodrigues&amp;dpl=dpl_B3LAhLHRN7yYwEUALuiZfMJLnk76" alt="Certificado Builders Guide to the AI SDK — Vercel" width="100%" /></a>
+<br /><strong>Builders Guide to the AI SDK</strong><br />Vercel · jan. de 2026 · <a href="https://vercel.com/academy/ai-sdk/certificate/kgTk2zVm8VZdyZPAg0HYnSav?certId=1521">Ver credencial</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/cert-advanced-react.svg" alt="Advanced React: Design System, Design Patterns e Performance — AI Nuggets" width="100%" />
+<br /><strong>Advanced React: Design System, Design Patterns e Performance</strong><br />AI Nuggets · jul. de 2025
+</td>
+<td width="50%" valign="top">
+<a href="https://www.udemy.com/course/aprenda-godot-e-gdscript-em-7-dias/"><img src="https://img-c.udemycdn.com/course/750x422/5149846_a24f_3.jpg" alt="Capa do curso Lógica de Programação + Projetos na Godot/GDScript — Udemy" width="100%" /></a>
+<br /><strong>Lógica de programação para jogos + projetos na Godot / GDScript 4.3+</strong><br />Udemy · jun. de 2024
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://www.udemy.com/certificate/UC-2f6f402f-7d9e-4808-8a5f-bf4459f5115e/"><img src="https://img-c.udemycdn.com/course/750x422/1732564_44ab.jpg" alt="Capa do curso Deep Learning com Python de A a Z — IA Expert Academy" width="100%" /></a>
+<br /><strong>Deep Learning com Python de A a Z</strong><br />IA Expert Academy · dez. de 2025 · <a href="https://www.udemy.com/certificate/UC-2f6f402f-7d9e-4808-8a5f-bf4459f5115e/">Ver credencial</a>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+
 **Aberto a oportunidades como desenvolvedor front-end/full-stack.** Me chama aqui no GitHub ou no [LinkedIn](https://www.linkedin.com/in/rianrodri/).
