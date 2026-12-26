@@ -76,5 +76,5 @@ Plataforma para escritores escreverem, publicarem e receberem feedback dos livro
 **Aberto a oportunidades como desenvolvedor front-end/full-stack.** Me chama aqui no GitHub ou no [LinkedIn](https://www.linkedin.com/in/rianrodri/).
 
 <p align="center">
-  <img src="assets/codex-underground.svg" width="100%" alt="Quadradinhos verdes de contribuições do GitHub formam @rianrp na estação main. O Codex usa um notebook e, quando o trem da linha R parte, aparece um mapa de branches do Git." />
+  <img src="assets/codex-underground.svg" width="100%" alt="Estação main em pixel art. Os 133 quadradinhos de @rianrp mostram 19 semanas de contribuições no GitHub. Quando o trem da linha R parte, aparece um mapa de branches do Git." />
 </p>

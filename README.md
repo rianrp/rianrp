@@ -76,5 +76,5 @@ A platform for writers to write, publish and get feedback on their books — a p
 **Open to opportunities as a front-end/full-stack developer.** Reach me here on GitHub or on [LinkedIn](https://www.linkedin.com/in/rianrodri/).
 
 <p align="center">
-  <img src="assets/codex-underground.svg" width="100%" alt="Green GitHub contribution squares spell @rianrp at main station. Codex works on a laptop as the R train pulls away, revealing a Git branch map." />
+  <img src="assets/codex-underground.svg" width="100%" alt="Pixel art of main station. The 133 squares spelling @rianrp show 19 weeks of GitHub contributions. The R train departs, revealing a Git branch map." />
 </p>

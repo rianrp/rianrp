@@ -18,7 +18,7 @@ import xml.etree.ElementTree as ET
 SVG = Path(__file__).resolve().parents[1] / "assets" / "codex-underground.svg"
 DAYS = 19 * 7
 LEVELS = ("NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE")
-# O nível zero precisa se destacar dos quadrados escuros do fundo.
+# Na pixel art com fundo transparente, mantenha o nível zero visível nos temas claro e escuro.
 COLORS = ("#568079", "#2dbd57", "#4bdf69", "#87ef99", "#ceffcf")
 PIXEL = re.compile(r'(<rect class="day" [^>]*?fill=")#[a-fA-F0-9]{6}(")')
 QUERY = """query {
