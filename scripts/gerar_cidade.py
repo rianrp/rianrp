@@ -2,13 +2,20 @@
 """Gera assets/cidade.svg: um prédio por mês de contribuições no GitHub e um
 herói original balançando entre eles. Só usa a biblioteca padrão e o `gh`.
 
-Uso: python3 scripts/gerar_cidade.py SEU_LOGIN [saida.svg]
+Uso: python3 scripts/gerar_cidade.py SEU_LOGIN [saida.svg] [pt|en]
 """
 import collections, datetime, json, math, random, subprocess, sys
 
 LOGIN = sys.argv[1]
 SAIDA = sys.argv[2] if len(sys.argv) > 2 else "assets/cidade.svg"
-MESES = "jan fev mar abr mai jun jul ago set out nov dez".split()
+IDIOMA = sys.argv[3] if len(sys.argv) > 3 else "pt"
+TXT = {
+    "pt": dict(meses="jan fev mar abr mai jun jul ago set out nov dez", placa="feito com Claude",
+               rodape="{} contribuições em 12 meses", rotulo="Cidade de contribuições de {}: {} nos últimos 12 meses", mil="."),
+    "en": dict(meses="jan feb mar apr may jun jul aug sep oct nov dec", placa="made with Claude",
+               rodape="{} contributions in 12 months", rotulo="{}'s contribution city: {} in the last 12 months", mil=","),
+}[IDIOMA]
+MESES = TXT["meses"].split()
 
 W, H, CHAO = 900, 506, 350
 N, PASSO, LARG, X0 = 12, 71, 56, 31
@@ -87,9 +94,9 @@ def n1(v):
 
 o = []
 a = o.append
-total = sum(p["v"] for p in predios)
+total = f'{sum(p["v"] for p in predios):,}'.replace(",", TXT["mil"])
 a(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" '
-  f'role="img" aria-label="Cidade de contribuições de {LOGIN}: {total} nos últimos 12 meses">')
+  f'role="img" aria-label="{TXT["rotulo"].format(LOGIN, total)}">')
 a('''<defs>
 <linearGradient id="ceu" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".55" stop-color="#0d1a1c"/><stop offset=".72" stop-color="#0f3324"/></linearGradient>
 <radialGradient id="halo"><stop offset="0" stop-color="#39d353" stop-opacity=".3"/><stop offset="1" stop-color="#39d353" stop-opacity="0"/></radialGradient>
@@ -138,7 +145,7 @@ while x < W:
 # plaquinha com a assinatura, atrás dos prédios mais baixos
 a(f'<path d="M440 196V{CHAO}M550 196V{CHAO}" stroke="#3d444d" stroke-width="4"/>'
   '<rect x="405" y="164" width="180" height="34" rx="6" fill="#161b22" stroke="#e8794a" stroke-width="2"/>'
-  '<text x="495" y="186" font-size="14" text-anchor="middle" fill="#ffb48c">feito com Claude</text>')
+  f'<text x="495" y="186" font-size="14" text-anchor="middle" fill="#ffb48c">{TXT["placa"]}</text>')
 
 for i, p in enumerate(predios):
     x, y, h, ini = p["x"], p["y"], p["h"], pousos[i] / DUR
@@ -177,7 +184,7 @@ for i, p in enumerate(predios):
     a(f'<path class="vivo" d="{"".join(acesos[p["mes"]])}" fill="#fff" fill-opacity=".12" stroke="#f0f6fc" stroke-width="1.3" opacity="0">'
       f'<animate attributeName="opacity" dur="{DUR:.2f}s" repeatCount="indefinite" calcMode="discrete" '
       f'keyTimes="0;{f(ini)};{f(fim)}" values="0;1;0"/></path>')
-a(f'<text x="{W / 2}" y="{H - 10}" font-size="11" text-anchor="middle" fill="#8b949e">{total} contribuições em 12 meses</text>')
+a(f'<text x="{W / 2}" y="{H - 10}" font-size="11" text-anchor="middle" fill="#8b949e">{TXT["rodape"].format(total)}</text>')
 
 # ---------- herói original: balão de conversa com brilho e lenço roxo (pés em 0,0)
 OLHOS = ('<ellipse cx="-3" cy="-17" rx="2.6" ry="3.8" fill="#2a1a14"/><ellipse cx="6" cy="-17" rx="2.6" ry="3.8" fill="#2a1a14"/>'
